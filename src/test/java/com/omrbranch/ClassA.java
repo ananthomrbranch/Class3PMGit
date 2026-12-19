@@ -16,5 +16,10 @@ public class ClassA {
 	public void tc5() {
 		System.out.println("tc6");
 	}
-
+	public void tc6() {
+		System.out.println("tc6");
+	}
+	public void tc7() {
+		System.out.println("tc7");
+	}
 }
