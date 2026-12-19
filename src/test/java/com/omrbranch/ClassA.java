@@ -10,5 +10,11 @@ public class ClassA {
 	public void tc3() {
 		System.out.println("tc3");
 	}
+	public void tc4() {
+		System.out.println("tc4");
+	}
+	public void tc5() {
+		System.out.println("tc6");
+	}
 
 }
